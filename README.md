@@ -118,39 +118,6 @@
 
 <hr>
 
-<h2>📂 Repository Structure</h2>
-
-<pre>
-Secure-Programming-Vulnerability-Analysis/
-│
-├── README.md
-│
-├── report1/
-│   ├── Project_labReport1_Rena_Assan.pdf
-│   └── exploits/
-│
-├── report2/
-│   ├── Group_1_F_report.pdf
-│   ├── Group_1_F_patch.txt
-│   └── patches/
-│
-├── report3/
-│   └── Group_1_F_Report.pdf
-│
-├── images/
-│   ├── ghidra-analysis.png
-│   ├── valgrind-results.png
-│   ├── exploit-demo.png
-│   └── overflow-analysis.png
-│
-└── docs/
-    ├── mitigation-notes.md
-    ├── exploitation-techniques.md
-    └── secure-coding-notes.md
-</pre>
-
-<hr>
-
 <h2>🚀 Key Learning Outcomes</h2>
 
 <ul>
